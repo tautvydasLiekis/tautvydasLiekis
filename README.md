@@ -4,8 +4,6 @@
 
 </div>
 
-## 📊 GitHub activity
-
 <p align="center">
   <a href="https://github.com/tautvydasLiekis">
     <img height="180" src="https://streak-stats.demolab.com?user=tautvydasLiekis&hide_border=true&theme=github-dark-blue" alt="Tautvydas's GitHub contribution streak" />

@@ -1,7 +1,5 @@
 <div align="center">
 
-# Hey, I'm Tautvydas 👋
-
 <img width="420" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" alt="Animated illustration of coding at night" />
 
 </div>

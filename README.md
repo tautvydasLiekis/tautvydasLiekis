@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="420" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" alt="Animated illustration of coding at night" />
+<img width="420" src="https://media2.giphy.com/media/v1.Y2lkPTZjMDliOTUydmN4bG05eG4xbnkweDVvcWgxd2l1cXExOTJibXpidTJyc3JqdHlibiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Rpl1sod1vCXK0L2SUN/giphy.gif" alt="Animated illustration of coding at night" />
 
 </div>
 
